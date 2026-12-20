@@ -1,0 +1,75 @@
+{
+  "dataset_source": "SetFit/amazon_reviews_multi_en (Hugging Face, train.jsonl)",
+  "trained_at_utc": "2026-12-20T15:20:00.969725+00:00",
+  "preprocessing": {
+    "initial_rows": 200000,
+    "missing_text_dropped": 0,
+    "missing_rating_dropped": 0,
+    "rating_counts_before_filter": {
+      "1": 40000,
+      "2": 40000,
+      "3": 40000,
+      "4": 40000,
+      "5": 40000
+    },
+    "neutral_3_star_removed": 40000,
+    "empty_after_clean_removed": 0,
+    "duplicates_removed": 955,
+    "final_rows": 159045,
+    "class_distribution": {
+      "Negative": 79641,
+      "Positive": 79404
+    },
+    "avg_word_count": 34.0059291395517,
+    "median_word_count": 24.0
+  },
+  "split": {
+    "train_size": 127236,
+    "test_size": 31809,
+    "train_distribution": {
+      "Negative": 63713,
+      "Positive": 63523
+    },
+    "test_distribution": {
+      "Negative": 15928,
+      "Positive": 15881
+    }
+  },
+  "models": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.8902197491276054,
+      "precision_positive": 0.8933265604165344,
+      "recall_positive": 0.8859013916000252,
+      "f1_positive": 0.889598482453367,
+      "confusion_matrix": [
+        [
+          14248,
+          1680
+        ],
+        [
+          1812,
+          14069
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Negative     0.8872    0.8945    0.8908     15928\n    Positive     0.8933    0.8859    0.8896     15881\n\n    accuracy                         0.8902     31809\n   macro avg     0.8902    0.8902    0.8902     31809\nweighted avg     0.8902    0.8902    0.8902     31809\n"
+    },
+    "Logistic Regression": {
+      "accuracy": 0.904618189820491,
+      "precision_positive": 0.9121591273660571,
+      "recall_positive": 0.8951577356589635,
+      "f1_positive": 0.9035784656454586,
+      "confusion_matrix": [
+        [
+          14559,
+          1369
+        ],
+        [
+          1665,
+          14216
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Negative     0.8974    0.9141    0.9056     15928\n    Positive     0.9122    0.8952    0.9036     15881\n\n    accuracy                         0.9046     31809\n   macro avg     0.9048    0.9046    0.9046     31809\nweighted avg     0.9048    0.9046    0.9046     31809\n"
+    }
+  },
+  "selected_model": "Logistic Regression"
+}

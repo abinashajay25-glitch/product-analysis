@@ -1,0 +1,11 @@
+# Amazon Product Review Sentiment Analysis Dependencies
+# Recommended Python version: 3.10 or higher (tested on Python 3.13.5)
+
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+joblib>=1.3.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+streamlit>=1.35.0
+requests>=2.31.0
